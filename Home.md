@@ -11,3 +11,5 @@ In the `[reflector]` section, make sure `enable-reflector` is not commented out 
 
     [reflector]
     enable-reflector=yes
+
+**Warning**: This can cause network problems if you set this on more than one computer on the same network (read the [man page](https://manpages.debian.org/stretch/avahi-daemon/avahi-daemon.conf.5.en.html#SECTION_%5BREFLECTOR%5D) for more info).
