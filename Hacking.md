@@ -4,7 +4,8 @@ For those interested in developing the extension itself, there are a few things 
 * We are currently using the LTS version of [node.js] (6.x). You will need to install this for development.
 * After you clone the git repository, run `npm install` to download the node modules.
 * Then you can open the folder in VS Code and run using the built-in debug tools.
-* If changes are made to `shell.ts`, the `native/*/shell` programs need to be updated using the `build-native.*` scripts. It is unlikely you will need to do this.
+* If changes are made to `shell.ts` or `debugServer.ts`, the `native/*/helper` programs need to be updated using the `build-native.*` scripts. It is unlikely you will need to do this.
+* To debug `debugServer.ts`, launch it using the "Launch Debug Server" configuration, then add the line `"debugServer": 4711` to `launch.json` in the extension host and start a debugging session.
 
 [LFS]: https://git-lfs.github.com
 [node.js]: https://nodejs.org
