@@ -13,3 +13,7 @@ In the `[reflector]` section, make sure `enable-reflector` is not commented out 
     enable-reflector=yes
 
 **Warning**: This *could* cause network problems if you set this on more than one computer and these computers are connected to multiple networks (read the [man page](https://manpages.debian.org/stretch/avahi-daemon/avahi-daemon.conf.5.en.html#SECTION_%5BREFLECTOR%5D) for more info).
+
+Additionally, for Bluetooth, if you are using a bridge to connect to the Internet (you probably are), you will need to disable multicast snooping on the bridge. You need to know of the bridge device. In this example it is `pan1` (so replace that value if yours is different).
+
+    sudo sh -c 'echo 0 > /sys/devices/virtual/net/pan1/bridge/multicast_snooping'
