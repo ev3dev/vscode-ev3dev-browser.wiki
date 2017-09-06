@@ -78,7 +78,3 @@ This page contains detailed information on the configuration settings.
   you don't like having your password stored in plain text, you can set the value to `null` (without quotes)
   and you will be prompted to enter your password when connecting. Likewise, if you have setup public key
   encryption, set this value to `null`.
-
-* `ev3devBrowser.visible`: This setting will hide the ev3dev browser without having to uninstall the extension.
-  If you use Visual Studio code for other things besides ev3dev programs, you may want to set this to `false`
-  in your global configuration settings and set it to `true` in the workspace settings for your ev3dev projects.
