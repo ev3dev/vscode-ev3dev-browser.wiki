@@ -34,7 +34,7 @@ This page contains detailed information on the configuration settings.
   instead:
 
   ```json
-  "ev3devBrowser.download.download": "awesome"
+  "ev3devBrowser.download.directory": "awesome"
   ```
 
 * `ev3devBrowser.download.exclude`: This setting specifies files to omit from the list of files matching
