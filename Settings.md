@@ -78,3 +78,8 @@ This page contains detailed information on the configuration settings.
   you don't like having your password stored in plain text, you can set the value to `null` (without quotes)
   and you will be prompted to enter your password when connecting. Likewise, if you have setup public key
   encryption, set this value to `null`.
+
+* `ev3devBrowser.confirmDelete`: Since deleting remote files cannot be undone, the extension presents a
+  confirmation dialog when deleting remote files and directories to prevent accidental deletion. By setting
+  this to `false`, the confirmation dialog will not be shown. When "Don't show this again" is selected in
+  in the confirmation message, this setting is automatically set to `false` globally.
