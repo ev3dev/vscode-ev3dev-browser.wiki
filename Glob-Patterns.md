@@ -14,3 +14,7 @@ Glob patterns are a type of wildcard matching for file names. They are used freq
 To match all Python files, all PNG files and all WAV files, including those in any subdirectory:
 
     {**/*.py,**/*.png,**/*.wav}
+
+To include all files in the `src` directory:
+
+    src/**
