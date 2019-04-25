@@ -1,5 +1,27 @@
 # Connection Issues
 
+## macOS
+
+**Problem: Fails to connect with EHOSTUNREACH**
+
+Full error message: `Failed to connect to ev3dev: connect EHOSTUNREACH fdc5:f7b4:b130::210:60ff:fedd:3845:22 - Local (:::49165)`
+
+Solution: Reconfigure IPv6 on your network interface.
+
+1. Go to _System Preferences_ > _Networking_.
+2. Select the network connection you are trying to use, e.g. _Wi-Fi_.
+3. Select _Advanced..._.
+4. Switch to the _TCP/IP_ tab.
+5. Change _Configure IPv6_ to _Local-link only_.
+6. Click _OK_.
+7. Click the _Apply_ button.
+8. Click _Advanced..._ again.
+9. Switch to the _TCP/IP_ tab again.
+10. Change _Configure IPv6_ back to _Automatically_.
+11. Click _OK_ again.
+12. Click the _Apply_ button again.
+
+
 ## Linux
 
 **Problem: USB Connection disconnects after a few minutes**
