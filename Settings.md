@@ -52,6 +52,12 @@ This page contains detailed information on the configuration settings.
   "ev3devBrowser.download.exclude": "**/*.go"
   ```
 
+  Use curly braces to exclude two or more patterns, like the two patterns above:
+
+  ```json
+  "ev3devBrowser.download.exclude": "{**/.*,**/*.go}"
+  ```
+
 * `ev3devBrowser.download.include`: This setting defines a glob pattern of files to download to the remote device.
   Here are a few examples:
 
