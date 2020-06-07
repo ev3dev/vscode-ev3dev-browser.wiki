@@ -1,4 +1,10 @@
+
 # Connection Issues
+
+## General
+
+If all else fails, try rebooting everything.
+
 
 ## macOS
 
@@ -32,3 +38,5 @@ Solution: Make sure `avahi-daemon` is installed and running.
 **Problem: USB Connection disconnects after a few minutes**
 
 Solution: NetworkManager will disable the IPv6 interface when no IPv4 connection is made. Either disable IPv4 in Network Manager or setup an IPv4 connection in Brickman.
+
+
