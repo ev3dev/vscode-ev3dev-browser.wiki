@@ -37,8 +37,7 @@ This page contains detailed information on the configuration settings.
   "ev3devBrowser.download.directory": "awesome"
   ```
 
-* `ev3devBrowser.download.exclude`: This setting specifies files to omit from the list of files matching
-  `ev3devBrowser.download.include`.
+* `ev3devBrowser.download.exclude`: This setting defines a glob pattern of files to omit when downloading files to the remote device.
 
   Omit hidden files, including those in subdirectories (default):
 
