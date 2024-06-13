@@ -43,6 +43,16 @@ Solution: NetworkManager will disable the IPv6 interface when no IPv4 connection
 
 **Problem: Device will not connect via bluetooth**
 
-Solution: needed
+Solution: Enter the IP address directly into VS Code
+
+1. Ensure you have renamed your EV3 device or you know the default name
+2. On VS Code, in the 'EV3 Device Browser' tab, click on connect to device
+3. A drop-down appears that searches for your device
+4. If you don't see your device, enter your device name manually
+5. Then, enter the IP address. You can get it from the top of the EV3 screen
+6. It should connect.
+
+In case after some days of programming, it doesn't connect to your device, repeat the process. 
+I don't know why VS Code does this.
 
 
